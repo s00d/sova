@@ -2,7 +2,7 @@
 [![downloads](https://img.shields.io/crates/d/sova-rate-limit?style=for-the-badge)](https://crates.io/crates/sova-rate-limit)
 [![docs.rs](https://img.shields.io/docsrs/sova-rate-limit?style=for-the-badge)](https://docs.rs/sova-rate-limit)
 [![License](https://img.shields.io/crates/l/sova-rate-limit?style=for-the-badge)](https://github.com/s00d/sova/blob/master/LICENSE)
-[![Donate](https://img.shields.io/badge/Donate-Donationalerts-ff4081?style=for-the-badge)](https://www.donationalerts.com/r/s00d88)
+[![Donate](https://img.shields.io/badge/Donate-DALink-ff4081?style=for-the-badge)](https://dalink.to/s00d88)
 
 # sova-rate-limit
 

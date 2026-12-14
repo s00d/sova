@@ -2,7 +2,7 @@
 [![downloads](https://img.shields.io/crates/d/cargo-sovax?style=for-the-badge)](https://crates.io/crates/cargo-sovax)
 [![docs.rs](https://img.shields.io/docsrs/cargo-sovax?style=for-the-badge)](https://docs.rs/cargo-sovax)
 [![License](https://img.shields.io/crates/l/cargo-sovax?style=for-the-badge)](https://github.com/s00d/sova/blob/master/LICENSE)
-[![Donate](https://img.shields.io/badge/Donate-Donationalerts-ff4081?style=for-the-badge)](https://www.donationalerts.com/r/s00d88)
+[![Donate](https://img.shields.io/badge/Donate-DALink-ff4081?style=for-the-badge)](https://dalink.to/s00d88)
 
 # cargo-sovax
 

@@ -2,7 +2,7 @@
 [![downloads](https://img.shields.io/crates/d/sova-cookies?style=for-the-badge)](https://crates.io/crates/sova-cookies)
 [![docs.rs](https://img.shields.io/docsrs/sova-cookies?style=for-the-badge)](https://docs.rs/sova-cookies)
 [![License](https://img.shields.io/crates/l/sova-cookies?style=for-the-badge)](https://github.com/s00d/sova/blob/master/LICENSE)
-[![Donate](https://img.shields.io/badge/Donate-Donationalerts-ff4081?style=for-the-badge)](https://www.donationalerts.com/r/s00d88)
+[![Donate](https://img.shields.io/badge/Donate-DALink-ff4081?style=for-the-badge)](https://dalink.to/s00d88)
 
 # sova-cookies
 

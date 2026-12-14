@@ -2,7 +2,7 @@
 [![downloads](https://img.shields.io/crates/d/sova-env?style=for-the-badge)](https://crates.io/crates/sova-env)
 [![docs.rs](https://img.shields.io/docsrs/sova-env?style=for-the-badge)](https://docs.rs/sova-env)
 [![License](https://img.shields.io/crates/l/sova-env?style=for-the-badge)](https://github.com/s00d/sova/blob/master/LICENSE)
-[![Donate](https://img.shields.io/badge/Donate-Donationalerts-ff4081?style=for-the-badge)](https://www.donationalerts.com/r/s00d88)
+[![Donate](https://img.shields.io/badge/Donate-DALink-ff4081?style=for-the-badge)](https://dalink.to/s00d88)
 
 # sova-env
 
